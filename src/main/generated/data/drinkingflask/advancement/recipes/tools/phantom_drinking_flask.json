@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "drinkingflask:phantom_drinking_flask"
+        "recipes": "drinkingflask:phantom_drinking_flask"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

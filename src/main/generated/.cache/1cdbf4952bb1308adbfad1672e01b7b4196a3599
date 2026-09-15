@@ -1,0 +1,5 @@
+// 26.3-rc-3	-999999999-01-01T00:00:00	DrinkingFlask/Recipes
+89130ec3429b6457e6a010a6ab916349a5658b3d data/drinkingflask/advancement/recipes/tools/drinking_flask.json
+fd50ce6cc9d93bd38f3c3d8e7d6ad8eb8e210382 data/drinkingflask/advancement/recipes/tools/phantom_drinking_flask.json
+5eee6bc6749902de46c1fbdfad633a138c4b7b0b data/drinkingflask/recipe/drinking_flask.json
+b56965b8ad4d2f3a8dd0f9626a4ba0b7b81179d1 data/drinkingflask/recipe/phantom_drinking_flask.json

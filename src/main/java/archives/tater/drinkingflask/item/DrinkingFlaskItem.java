@@ -11,6 +11,7 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.stats.Stats;
 import net.minecraft.util.ARGB;
+import net.minecraft.util.Prediction;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
@@ -84,7 +85,7 @@ public class DrinkingFlaskItem extends Item {
         if (drinkStack.isEmpty())
             return remainder;
 
-        user.getInventory().placeItemBackInInventory(remainder);
+        user.getInventory().placeItemBackInInventory(remainder, Prediction.PREDICTED);
         return drinkStack;
     }
 
