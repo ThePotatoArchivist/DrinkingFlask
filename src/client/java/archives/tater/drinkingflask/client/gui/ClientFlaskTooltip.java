@@ -8,8 +8,8 @@ import net.fabricmc.api.Environment;
 
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.client.gui.screens.inventory.tooltip.ClientTooltipComponent;
-import net.minecraft.client.renderer.RenderPipelines;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStackTemplate;
 
@@ -46,7 +46,7 @@ public record ClientFlaskTooltip(List<ItemStackTemplate> contents) implements Cl
 
     private void extractSlot(int x, int y, int index, GuiGraphicsExtractor graphics, Font font) {
         var stack = contents.get(index).create();
-        graphics.blitSprite(RenderPipelines.GUI_TEXTURED, TEXTURE, 18, 18, 0, 0, x, y, 18, 18);
+        graphics.blitSprite(GuiPipeline.TEXTURED, TEXTURE, 18, 18, 0, 0, x, y, 18, 18);
         graphics.item(stack, x + 1, y + 1, index);
         graphics.itemDecorations(font, stack, x + 1, y + 1);
     }
